@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Fretouuu",
+    "slug": "freto-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.freto.app2026",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1E3A8A"
+      },
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#1E3A8A"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c4a19f38-47e5-4090-a83b-902e760db9f3"
+      }
+    }
+  }
+}
